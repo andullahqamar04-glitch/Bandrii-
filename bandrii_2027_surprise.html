@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d25">
+<title>For Bandrii ✨ | 2027</title>
+<style>
+:root{--ink:#f8f3ff;--muted:#c8bddf;--pink:#ff8fc8;--violet:#a995ff;--glass:rgba(255,255,255,.09)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:radial-gradient(ellipse at 20% 15%,#49306d 0,transparent 36%),radial-gradient(ellipse at 85% 80%,#51264f 0,transparent 35%),linear-gradient(145deg,#090b1c,#17102c 55%,#25132e);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(2px 2px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 40% 70%,#fff,transparent),radial-gradient(2px 2px at 77% 18%,#fff,transparent),radial-gradient(1px 1px at 90% 60%,#fff,transparent),radial-gradient(1px 1px at 30% 42%,#fff,transparent);background-size:230px 190px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.95;transform:translateY(-5px)}}
+@keyframes float{50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes glow{50%{box-shadow:0 0 35px #ff8fc866,0 0 70px #a995ff33}}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+main{width:min(720px,92vw);margin:auto;min-height:100vh;display:grid;place-items:center;padding:30px 0;position:relative;z-index:1}
+.screen{display:none;width:100%;text-align:center;animation:pop .7s ease both}.screen.active{display:block}
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:#d5c8ff;font-size:.72rem}
+h1{font-size:clamp(2.6rem,9vw,5rem);line-height:1.03;margin:18px 0 12px;letter-spacing:-.05em;background:linear-gradient(100deg,#fff,#ffc1e1 45%,#bdb1ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.8rem,6vw,3rem);margin:12px 0}
+p{color:var(--muted);line-height:1.75}
+.sub{font-size:1.05rem;max-width:520px;margin:0 auto 28px}
+.panel{background:var(--glass);border:1px solid #ffffff24;backdrop-filter:blur(16px);border-radius:28px;padding:clamp(22px,5vw,38px);box-shadow:0 18px 70px #0005}
+button{border:0;border-radius:999px;padding:15px 24px;font-weight:800;font-size:1rem;color:#24132f;background:linear-gradient(110deg,#ffc0df,#c8bbff);cursor:pointer;box-shadow:0 8px 30px #bd8cff33;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-3px);filter:brightness(1.07)}button:active{transform:scale(.97)}
+.secondary{background:#ffffff12;color:#f8efff;border:1px solid #ffffff35;box-shadow:none}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.orb{font-size:5rem;display:inline-block;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 0 25px #ff9acb88)}
+.giftrow{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:28px 0}
+.gift{width:112px;height:112px;border:1px solid #ffffff35;border-radius:24px;background:#ffffff0d;color:white;font-size:2.5rem;display:grid;place-items:center;animation:glow 3s infinite}
+.gift span{font-size:.7rem;display:block;color:#d8c9ed;margin-top:-18px}
+.envelope{width:min(250px,65vw);height:165px;margin:28px auto;position:relative;cursor:pointer;filter:drop-shadow(0 12px 25px #0006);animation:float 3.2s ease-in-out infinite}
+.envbody{position:absolute;inset:0;background:linear-gradient(145deg,#ff9fcb,#b69cff);border-radius:12px;overflow:hidden}
+.envbody:before,.envbody:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid}
+.envbody:before{left:0;border-width:0 125px 100px 0;border-color:transparent transparent #f7c0df transparent}
+.envbody:after{right:0;border-width:100px 125px 0 0;border-color:#d5baff transparent transparent transparent}
+.flap{position:absolute;z-index:2;top:0;left:0;width:0;height:0;border-left:125px solid transparent;border-right:125px solid transparent;border-top:95px solid #ffe0ef;transform-origin:top;transition:transform .7s}
+.seal{position:absolute;z-index:3;left:calc(50% - 18px);top:65px;font-size:2rem}
+.envelope.open .flap{transform:rotateX(180deg)}
+.letter{max-height:58vh;overflow:auto;text-align:left;background:linear-gradient(145deg,#fff9f4,#f6e9ff);color:#46334f;border-radius:20px;padding:clamp(20px,5vw,34px);box-shadow:0 15px 50px #0004}
+.letter h3{color:#9c4e86;text-align:center;font-size:1.55rem;margin:0 0 18px}
+.letter p{color:#594b60;line-height:1.85;margin:0 0 15px;font-size:.98rem}
+.sign{text-align:right!important;font-weight:700;color:#99517f!important}
+.footer{font-size:.78rem;color:#a99bbc;margin-top:24px}
+.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall linear forwards}
+@media(max-width:480px){.panel{border-radius:23px}.gift{width:94px;height:94px}.sub{font-size:.96rem}}
+</style>
+</head>
+<body>
+<main>
+<section class="screen active" id="welcome">
+  <div class="kicker">A little surprise, made just for you</div>
+  <div class="orb">✦</div>
+  <h1>Hey, Bandrii!</h1>
+  <p class="sub">The new year is almost here… and someone has a little message waiting for you.</p>
+  <div class="actions"><button onclick="go('choose')">Open your surprise ✨</button></div>
+  <div class="footer">A tiny corner of the internet, just for you ♡</div>
+</section>
+
+<section class="screen" id="choose">
+  <div class="kicker">New year • New memories</div>
+  <h2>Pick your little surprise 🎁</h2>
+  <p class="sub">One of these is hiding something special. Tap to reveal it!</p>
+  <div class="giftrow">
+    <button class="gift" onclick="reveal(0)" aria-label="Open star gift">🌟<span>Gift 01</span></button>
+    <button class="gift" onclick="reveal(1)" aria-label="Open heart gift">💗<span>Gift 02</span></button>
+    <button class="gift" onclick="reveal(2)" aria-label="Open sparkle gift">🦋<span>Gift 03</span></button>
+  </div>
+  <p id="giftMessage" aria-live="polite">Choose any gift to continue 💫</p>
+  <div class="actions"><button class="secondary" onclick="go('welcome')">Go back</button></div>
+</section>
+
+<section class="screen" id="envelopeScreen">
+  <div class="kicker">A message from the heart</div>
+  <h2>You've got a letter 💌</h2>
+  <p class="sub">Tap the envelope to open it.</p>
+  <div class="envelope" id="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="Open letter">
+    <div class="envbody"></div><div class="flap"></div><div class="seal">💗</div>
+  </div>
+  <div class="actions"><button class="secondary" onclick="go('choose')">Back</button></div>
+</section>
+
+<section class="screen" id="letterScreen">
+  <div class="kicker">A note for Bandrii</div>
+  <h2>Read this when you're ready ♡</h2>
+  <article class="letter">
+    <h3>Happy New Year! ❤️✨</h3>
+    <p>Pichla saal hum dono ke liye bohat kuch lekar aaya. Bohat si achi yaadein bani, kuch misunderstandings hui, mistakes bhi hui aur kaafi problems bhi face karni parin. Maine bhi galtiyan ki aur tumse bhi hui hongi, lekin main nahi chahta ke hum apni purani baaton ko lekar naye saal mein enter karein.</p>
+    <p>Main chahta hoon ke is naye saal mein hum ek fresh start karein. Ek doosre ki galtiyon ko maaf karein, purani baaton ko peeche chhor dein aur apni friendship ko pehle se bhi zyada strong aur beautiful banayein.</p>
+    <p>Tum meri life mein un logon mein se ho jinki presence mere liye genuinely matter karti hai. Ho sakta hai main har baar express na kar paun, lekin tumhari khushi, tumhari smile aur tumhara acha rehna mere liye bohat important hai.</p>
+    <p>Bas meri yehi wish hai ke is saal hum aur zyada memories banayein, khoob hasein, ek doosre ko tang karein, har situation mein ek doosre ko samjhein aur kabhi choti choti baaton ki wajah se door na hon.</p>
+    <p>Aur haan, chahe kitni bhi problems aa jayein, umeed hai hum hamesha ek doosre ka saath denge. ❤️</p>
+    <p><strong>Thank you meri life ka ek beautiful part banne ke liye. I hope this year brings you endless happiness, success and everything you deserve. Happy New Year once again! 🫶🏻❤️</strong></p>
+    <p class="sign">With lots of good wishes ✨</p>
+  </article>
+  <div class="actions"><button onclick="celebrate()">One last surprise 🎆</button></div>
+  <p class="footer">Made with good wishes for your 2027 ♡</p>
+</section>
+
+<section class="screen" id="finalScreen">
+  <div class="orb">🎆</div>
+  <div class="kicker">Here's to a fresh chapter</div>
+  <h1>Cheers to 2027!</h1>
+  <p class="sub">More laughter, more memories, more kindness — and a year full of beautiful moments. ❤️</p>
+  <button onclick="go('welcome')">Replay the surprise ↻</button>
+  <div class="footer">Happy New Year, Bandrii! 🫶🏻</div>
+</section>
+</main>
+<script>
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function reveal(n){const messages=['A little sparkle for your year ✨','A reminder that you matter 💗','A wish for new adventures 🦋'];document.getElementById('giftMessage').textContent=messages[n];setTimeout(()=>go('envelopeScreen'),850);}
+function openLetter(){document.getElementById('envelope').classList.add('open');setTimeout(()=>go('letterScreen'),550);}
+function celebrate(){go('finalScreen');const symbols=['✨','💗','🎉','🌟','🦋'];for(let i=0;i<55;i++){const e=document.createElement('div');e.className='confetti';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(2+Math.random()*3)+'s';e.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),5200);}}
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+</script>
+</body>
+</html>
